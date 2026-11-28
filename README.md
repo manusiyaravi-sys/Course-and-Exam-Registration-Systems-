@@ -101,6 +101,7 @@ Demonstrate the logic of an algorithm.
 
 Describe the steps performed in a UML use case.
 
+<img width="1501" height="763" alt="image" src="https://github.com/user-attachments/assets/1d0bd56d-083e-4b10-bfad-c9405660f329" />
 
 
 
@@ -122,6 +123,7 @@ Model the logic of a sophisticated procedure, function, or operation. See how ob
 
 Plan and understand the detailed functionality of an existing or future scenario.
 
+<img width="1669" height="842" alt="se 5 seq" src="https://github.com/user-attachments/assets/c31e98bb-d9e2-4039-98f1-cedc934a59f6" />
 
 
 
