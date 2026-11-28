@@ -1,8 +1,8 @@
 # Course-Reservation-and-Exam-registration-systems
 
-# Reg No:
-# Name:
-# Date:
+# Reg No:212225240083
+# Name:MANUSIYA R
+# Date:28-11-2026
 
 
 # AIM:
@@ -40,6 +40,7 @@ Specifying the context and requirements of a system
 → Modeling the basic flow of events in a sina use case.
 
 
+<img width="2372" height="1347" alt="se5use" src="https://github.com/user-attachments/assets/92bb9299-c35f-4a14-bb00-a17fbd8e9955" />
 
 
 
